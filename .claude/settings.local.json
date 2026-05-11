@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(composer install:*)",
+      "Bash(where:*)",
+      "Bash(npm --version)",
+      "Bash(npm install)",
+      "Bash(php:*)",
+      "Bash(/c/xampp/php/php.exe --version)",
+      "Bash(/c/xampp/php/php.exe /c/ProgramData/ComposerSetup/bin/composer.phar:*)",
+      "Bash(dir:*)",
+      "Bash(npx tsc:*)",
+      "Bash(timeout 15 npx vite:*)"
+    ]
+  }
+}

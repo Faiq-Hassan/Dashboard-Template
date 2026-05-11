@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WowDash - React Admin Dashboard</title>
+    <link rel="icon" type="image/png" href="/assets/images/favicon.png" sizes="16x16" />
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet" />
+    <!-- Remix Icon font CSS -->
+    <link rel="stylesheet" href="/assets/css/remixicon.css" />
+    <!-- Apex Chart CSS -->
+    <link rel="stylesheet" href="/assets/css/lib/apexcharts.css" />
+    <!-- Data Table CSS -->
+    <link rel="stylesheet" href="/assets/css/lib/dataTables.min.css" />
+    <!-- Text Editor CSS -->
+    <link rel="stylesheet" href="/assets/css/lib/editor-katex.min.css" />
+    <link rel="stylesheet" href="/assets/css/lib/editor.atom-one-dark.min.css" />
+    <link rel="stylesheet" href="/assets/css/lib/editor.quill.snow.css" />
+    <!-- Date picker CSS -->
+    <link rel="stylesheet" href="/assets/css/lib/flatpickr.min.css" />
+    <!-- Calendar CSS -->
+    <link rel="stylesheet" href="/assets/css/lib/full-calendar.css" />
+    <!-- Vector Map CSS -->
+    <link rel="stylesheet" href="/assets/css/lib/jquery-jvectormap-2.0.5.css" />
+    <!-- Popup CSS -->
+    <link rel="stylesheet" href="/assets/css/lib/magnific-popup.css" />
+    <!-- Slick Slider CSS -->
+    <link rel="stylesheet" href="/assets/css/lib/slick.css" />
+    <!-- Prism CSS -->
+    <link rel="stylesheet" href="/assets/css/lib/prism.css" />
+    <!-- File Upload CSS -->
+    <link rel="stylesheet" href="/assets/css/lib/file-upload.css" />
+    <!-- Audio Player CSS -->
+    <link rel="stylesheet" href="/assets/css/lib/audioplayer.css" />
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="/assets/css/style.css" />
+
+    <!-- FOUC Prevention -->
+    <script>
+      (function() {
+        var theme = localStorage.getItem('theme') || 'light';
+        document.documentElement.setAttribute('data-theme', theme);
+        if (theme === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+</head>
+<body class="dark:bg-neutral-800 bg-neutral-100 dark:text-white">
+    <div id="root"></div>
+    <!-- jQuery library -->
+    <script src="/assets/js/lib/jquery-3.7.1.min.js"></script>
+    <!-- Apex Chart -->
+    <script src="/assets/js/lib/apexcharts.min.js"></script>
+    <!-- Data Table -->
+    <script src="/assets/js/lib/simple-datatables.min.js"></script>
+    <!-- Iconify Font -->
+    <script src="/assets/js/lib/iconify-icon.min.js"></script>
+    <!-- jQuery UI -->
+    <script src="/assets/js/lib/jquery-ui.min.js"></script>
+    <!-- Vector Map -->
+    <script src="/assets/js/lib/jquery-jvectormap-2.0.5.min.js"></script>
+    <script src="/assets/js/lib/jquery-jvectormap-world-mill-en.js"></script>
+    <!-- Popup -->
+    <script src="/assets/js/lib/magnifc-popup.min.js"></script>
+    <!-- Slick Slider -->
+    <script src="/assets/js/lib/slick.min.js"></script>
+    <!-- Prism -->
+    <script src="/assets/js/lib/prism.js"></script>
+    <!-- File Upload -->
+    <script src="/assets/js/lib/file-upload.js"></script>
+    <!-- Audio Player -->
+    <script src="/assets/js/lib/audioplayer.js"></script>
+    <!-- Flowbite -->
+    <script src="/assets/js/flowbite.min.js"></script>
+    <!-- Main App JS -->
+    <script src="/assets/js/app.js"></script>
+
+    <script type="module" src="/src/main.tsx"></script>
+</body>
+</html>
